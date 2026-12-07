@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_stage">#050B14</color>
+    <color name="color_bg">#08121F</color>
+    <color name="color_surface">#0F2036</color>
+    <color name="color_ink">#EAF1FB</color>
+    <color name="color_muted">#93A6C1</color>
+    <color name="color_line">#1D3250</color>
+    <color name="color_court">#7FA1FF</color>
+    <color name="color_on_court">#06122B</color>
+    <color name="color_lime">#D9F24B</color>
+    <color name="color_lime_ink">#0B1F3A</color>
+    <color name="color_sky">#10284A</color>
+    <color name="color_ok">#5FD39A</color>
+    <color name="color_ok_bg">#245FD39A</color>
+    <color name="color_danger">#FF8593</color>
+    <color name="color_danger_bg">#24FF8593</color>
+    <color name="color_bar">#16304F</color>
+    <color name="color_bar_ink">#8DA3C3</color>
+    <color name="color_court_rim">#10284A</color>
+    <color name="color_court_floor">#1B3F9F</color>
+    <color name="color_ticket_bg">#16304F</color>
+    <color name="color_ticket_ink">#EAF1FB</color>
+    <color name="color_ticket_border">#1D3250</color>
+    <color name="color_switch_track">#2A4870</color>
+    <color name="color_slot_range_bg">#2E7FA1FF</color>
+</resources>

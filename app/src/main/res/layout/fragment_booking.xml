@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollBooking"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_bg"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingStart="20dp"
+    android:paddingTop="76dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="104dp"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtBookingTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:letterSpacing="-0.02"
+            android:text="@string/booking_title"
+            android:textColor="@color/color_ink"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Court type -->
+        <TextView
+            android:id="@+id/lblCourtType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_court_type"
+            android:textColor="@color/color_ink"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input">
+
+            <Spinner
+                android:id="@+id/spinnerCourtType"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:backgroundTint="@color/color_muted"
+                android:paddingStart="6dp"
+                android:paddingEnd="10dp"
+                android:popupBackground="@color/color_surface"
+                android:spinnerMode="dropdown" />
+        </FrameLayout>
+
+        <!-- Play date -->
+        <TextView
+            android:id="@+id/lblPlayDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_play_date"
+            android:textColor="@color/color_ink"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/inputPlayDate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input"
+            android:clickable="true"
+            android:drawablePadding="10dp"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/color_ink"
+            android:textSize="16sp"
+            app:drawableEndCompat="@drawable/ic_calendar"
+            app:drawableTint="@color/color_muted"
+            tools:text="Mon, Dec 7" />
+
+        <!-- Start time + live range readout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/lblStartTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/label_start_time"
+                android:textColor="@color/color_ink"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtTimeRangeOut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/color_court"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="13:00 - 15:00" />
+        </LinearLayout>
+
+        <GridLayout
+            android:id="@+id/gridTimeSlots"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alignmentMode="alignBounds"
+            android:columnCount="4"
+            android:useDefaultMargins="false" />
+
+        <!-- Rental duration -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/lblRentalDuration"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/label_rental_duration"
+                android:textColor="@color/color_ink"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtHoursOut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/color_court"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                tools:text="2 hours" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/seekBarHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:max="4"
+            android:minHeight="36dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:progress="1"
+            android:progressDrawable="@drawable/seekbar_duration"
+            android:splitTrack="false"
+            android:thumb="@drawable/thumb_lime"
+            android:thumbOffset="14dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tick_1"
+                android:textColor="@color/color_muted"
+                android:textSize="12sp" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tick_2"
+                android:textColor="@color/color_muted"
+                android:textSize="12sp" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tick_3"
+                android:textColor="@color/color_muted"
+                android:textSize="12sp" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tick_4"
+                android:textColor="@color/color_muted"
+                android:textSize="12sp" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tick_5"
+                android:textColor="@color/color_muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Equipment -->
+        <TextView
+            android:id="@+id/lblEquipment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/label_equipment"
+            android:textColor="@color/color_ink"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/rowExtraRacket"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="48dp"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="8dp">
+
+                <CheckBox
+                    android:id="@+id/chkRacket"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:button="@drawable/selector_checkbox"
+                    android:minHeight="36dp"
+                    android:paddingStart="10dp"
+                    android:text="@string/extra_racket"
+                    android:textColor="@color/color_ink"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    app:buttonTint="@null" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/extra_racket_price"
+                    android:textColor="@color/color_muted"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/color_line" />
+
+            <LinearLayout
+                android:id="@+id/rowExtraBalls"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="48dp"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="8dp">
+
+                <CheckBox
+                    android:id="@+id/chkBalls"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:button="@drawable/selector_checkbox"
+                    android:minHeight="36dp"
+                    android:paddingStart="10dp"
+                    android:text="@string/extra_balls"
+                    android:textColor="@color/color_ink"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    app:buttonTint="@null" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/extra_balls_price"
+                    android:textColor="@color/color_muted"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/color_line" />
+
+            <LinearLayout
+                android:id="@+id/rowExtraTowel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="48dp"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="8dp">
+
+                <CheckBox
+                    android:id="@+id/chkTowel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:button="@drawable/selector_checkbox"
+                    android:minHeight="36dp"
+                    android:paddingStart="10dp"
+                    android:text="@string/extra_towel"
+                    android:textColor="@color/color_ink"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    app:buttonTint="@null" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/extra_towel_price"
+                    android:textColor="@color/color_muted"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Payment method -->
+        <TextView
+            android:id="@+id/lblPaymentMethod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/label_payment_method"
+            android:textColor="@color/color_ink"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupPayment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/radioGooglePay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_choice_row"
+                android:buttonTint="@color/color_court"
+                android:checked="true"
+                android:drawableStart="@drawable/ic_pay_google"
+                android:drawablePadding="12dp"
+                android:gravity="center_vertical"
+                android:minHeight="52dp"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:text="@string/pay_google"
+                android:textColor="@color/color_ink"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/radioApplePay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_choice_row"
+                android:buttonTint="@color/color_court"
+                android:drawableStart="@drawable/ic_pay_apple"
+                android:drawablePadding="12dp"
+                android:gravity="center_vertical"
+                android:minHeight="52dp"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:text="@string/pay_apple"
+                android:textColor="@color/color_muted"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/radioPayPal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_choice_row"
+                android:buttonTint="@color/color_court"
+                android:drawableStart="@drawable/ic_pay_paypal"
+                android:drawablePadding="12dp"
+                android:gravity="center_vertical"
+                android:minHeight="52dp"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:text="@string/pay_paypal"
+                android:textColor="@color/color_muted"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/radioVisa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_choice_row"
+                android:buttonTint="@color/color_court"
+                android:drawableStart="@drawable/ic_pay_visa"
+                android:drawablePadding="12dp"
+                android:gravity="center_vertical"
+                android:minHeight="52dp"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:text="@string/pay_visa"
+                android:textColor="@color/color_muted"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/radioQris"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_choice_row"
+                android:buttonTint="@color/color_court"
+                android:drawableStart="@drawable/ic_pay_qris"
+                android:drawablePadding="12dp"
+                android:gravity="center_vertical"
+                android:minHeight="52dp"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:text="@string/pay_qris"
+                android:textColor="@color/color_muted"
+                android:textSize="15sp" />
+        </RadioGroup>
+
+        <!-- Booking summary card -->
+        <LinearLayout
+            android:id="@+id/cardBookingSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_court_card"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/txtSummaryHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:text="@string/booking_summary_title"
+                android:textColor="@color/color_ink"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtAvailability"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_avail_ok"
+                android:paddingStart="15dp"
+                android:paddingTop="13dp"
+                android:paddingEnd="15dp"
+                android:paddingBottom="13dp"
+                android:textColor="@color/color_ok"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Available: Court 1, 09:00 - 11:00" />
+
+            <LinearLayout
+                android:id="@+id/layoutSummaryItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/divider_dashed"
+                android:layerType="software" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="4dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/summary_total"
+                    android:textColor="@color/color_ink"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtSummaryTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/color_ink"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    tools:text="Rp 240,000" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBookNow"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/selector_button_lime"
+                android:stateListAnimator="@null"
+                android:text="@string/btn_book_now"
+                android:textAllCaps="false"
+                android:textColor="@color/color_lime_ink"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

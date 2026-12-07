@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Top Bar -->
+    <string name="app_name">Smash Padel</string>
+    <string name="brand_name">Smash Padel</string>
+    <string name="app_brand">Smash Padel</string>
+    <string name="court_hint_touch">Touch the court</string>
+    <string name="court_hint_hover">Hover over the court</string>
+    <string name="cd_brand_ball">Smash Padel ball</string>
+    <string name="cd_theme_toggle">Dark mode</string>
+    <string name="cd_dark_mode">Dark mode</string>
+    <string name="action_logout">Log out</string>
+
+    <!-- Login / Sign up Screen -->
+    <string name="login_title">Play padel,\nskip the queue.</string>
+    <string name="login_subtitle">Pick a court. We check the schedule.</string>
+    <string name="tab_login">Log in</string>
+    <string name="tab_signup">Sign up</string>
+    <string name="label_full_name">Full name</string>
+    <string name="hint_full_name">Alex Morgan</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">name@email.com</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">At least 6 characters</string>
+    <string name="action_show">Show</string>
+    <string name="action_hide">Hide</string>
+    <string name="btn_login">Log in</string>
+    <string name="btn_create_account">Create account</string>
+    <string name="login_demo_hint">Demo account: demo@padel.id / padel123</string>
+
+    <!-- Auth Validation & Errors -->
+    <string name="err_name_short">Enter your full name, at least 2 letters.</string>
+    <string name="err_email_invalid">That email looks off. Try name@email.com</string>
+    <string name="err_password_short">Password must be at least 6 characters.</string>
+    <string name="err_email_registered">This email is already registered. Switch to Log in.</string>
+    <string name="err_wrong_credentials">Wrong email or password.</string>
+    <string name="err_auth_failed">Authentication failed. Please try again.</string>
+
+    <!-- Home Screen -->
+    <string name="home_greet_default">Hi</string>
+    <string name="home_greet_format">Hi, %1$s</string>
+    <string name="home_subtitle">Open slots today, straight from the schedule.</string>
+    <string name="home_next_booking_heading">Your next booking</string>
+    <string name="home_empty_next">No bookings yet. Pick a court above to get started.</string>
+    <string name="court_price_per_hour">%1$s/hour</string>
+    <string name="open_slots_today_singular">%1$d open slot today</string>
+    <string name="open_slots_today_plural">%1$d open slots today</string>
+    <string name="court_count_singular">%1$d court</string>
+    <string name="court_count_plural">%1$d courts</string>
+
+    <!-- Courts -->
+    <string name="court_outdoor">Outdoor Classic</string>
+    <string name="court_indoor">Indoor Panoramic</string>
+    <string name="court_glass">Premium Glass</string>
+    <string name="court_option_format">%1$s (%2$s/hour)</string>
+
+    <!-- Equipment Extras -->
+    <string name="extra_racket">Racket rental</string>
+    <string name="extra_balls">New balls</string>
+    <string name="extra_towel">Towel</string>
+    <string name="extra_racket_price">Rp\u00A030,000</string>
+    <string name="extra_balls_price">Rp\u00A020,000</string>
+    <string name="extra_towel_price">Rp\u00A010,000</string>
+
+    <!-- Payment Methods -->
+    <string name="pay_google">Google Pay</string>
+    <string name="pay_apple">Apple Pay</string>
+    <string name="pay_paypal">PayPal</string>
+    <string name="pay_visa">Credit Card</string>
+    <string name="pay_qris">QRIS</string>
+
+    <!-- Booking Screen -->
+    <string name="booking_title">Book a court</string>
+    <string name="label_court_type">Court type</string>
+    <string name="label_play_date">Play date</string>
+    <string name="label_start_time">Start time</string>
+    <string name="label_rental_duration">Rental duration</string>
+    <string name="duration_hour_singular">%1$d hour</string>
+    <string name="duration_hour_plural">%1$d hours</string>
+    <string name="tick_1">1</string>
+    <string name="tick_2">2</string>
+    <string name="tick_3">3</string>
+    <string name="tick_4">4</string>
+    <string name="tick_5">5</string>
+    <string name="label_equipment">Equipment</string>
+    <string name="label_payment_method">Payment method</string>
+    <string name="booking_summary_title">Booking summary</string>
+    <string name="btn_book_now">Book now</string>
+    <string name="avail_none">No open slots for this choice. Try another date, duration or court type.</string>
+    <string name="avail_ok_format">Available: Court %1$d, %2$s - %3$s</string>
+    <string name="summary_court_rental_format">Court rental (%1$s)</string>
+    <string name="summary_total">Total</string>
+    <string name="slot_note_after_closing">after closing</string>
+    <string name="slot_note_past">past</string>
+    <string name="slot_note_full">full</string>
+    <string name="slot_note_available">available</string>
+    <string name="err_slot_conflict">That slot was just booked. Please pick another open time.</string>
+    <string name="err_booking_failed">Could not save booking. Please try again.</string>
+    <string name="err_date_range">Please choose a date between today and 30 days ahead.</string>
+
+    <!-- History Screen & Dialogs -->
+    <string name="history_title">Booking history</string>
+    <string name="history_empty">No bookings yet. Open the Book tab to reserve your first court.</string>
+    <string name="booking_card_title_format">%1$s, Court %2$d</string>
+    <string name="booking_card_meta_format">%1$s, %2$s - %3$s%4$s</string>
+    <string name="booking_card_code_pay_format">%1$s, %2$s</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="dialog_cancel_title">Cancel booking?</string>
+    <string name="dialog_cancel_message">Cancel this booking? The slot opens up for other players.</string>
+    <string name="dialog_cancel_confirm">Cancel booking</string>
+    <string name="dialog_cancel_keep">Keep</string>
+    <string name="dialog_logout_title">Log out?</string>
+    <string name="dialog_logout_message">Sign out of your Smash Padel account?</string>
+    <string name="dialog_logout_confirm">Log out</string>
+    <string name="dialog_logout_stay">Stay</string>
+
+    <!-- Success Screen -->
+    <string name="success_title">Court locked in.</string>
+    <string name="success_subtitle">Show this code at the front desk when you arrive.</string>
+    <string name="btn_view_history">View history</string>
+    <string name="btn_book_again">Book again</string>
+    <string name="ticket_total_via_format">%1$s via %2$s</string>
+
+    <!-- Bottom Tab Bar -->
+    <string name="nav_home">Home</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_history">History</string>
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_book">Book a court</string>
+    <string name="cd_nav_history">History</string>
+</resources>

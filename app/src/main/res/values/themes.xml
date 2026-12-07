@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BookingPadel" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_court</item>
+        <item name="colorOnPrimary">@color/color_on_court</item>
+        <item name="colorSecondary">@color/color_court</item>
+        <item name="colorOnSecondary">@color/color_on_court</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_ink</item>
+        <item name="colorOutline">@color/color_line</item>
+        <item name="android:colorBackground">@color/color_bg</item>
+        <item name="colorOnBackground">@color/color_ink</item>
+        <item name="android:windowBackground">@color/color_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="alertDialogTheme">@style/Theme.BookingPadel.Dialog</item>
+    </style>
+
+    <style name="Theme.BookingPadel" parent="Base.Theme.BookingPadel" />
+
+    <style name="Theme.BookingPadel.Dialog" parent="ThemeOverlay.Material3.Dialog.Alert">
+        <item name="colorPrimary">@color/color_court</item>
+        <item name="colorOnPrimary">@color/color_on_court</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_ink</item>
+        <item name="android:textColorPrimary">@color/color_ink</item>
+        <item name="android:textColorSecondary">@color/color_muted</item>
+    </style>
+
+    <style name="Theme.BookingPadel.DatePicker" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorAccent">@color/color_court</item>
+        <item name="colorPrimary">@color/color_court</item>
+        <item name="colorPrimaryDark">@color/color_court_rim</item>
+        <item name="colorOnPrimary">@color/color_on_court</item>
+        <item name="android:windowBackground">@color/color_surface</item>
+        <item name="android:colorBackground">@color/color_surface</item>
+        <item name="android:textColorPrimary">@color/color_ink</item>
+        <item name="android:textColorSecondary">@color/color_muted</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.BookingPadel.DialogButton.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.BookingPadel.DialogButton.Negative</item>
+    </style>
+
+    <style name="Widget.BookingPadel.DialogButton.Positive" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/color_court</item>
+    </style>
+
+    <style name="Widget.BookingPadel.DialogButton.Negative" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/color_muted</item>
+    </style>
+</resources>
