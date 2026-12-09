@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413122938396",
+    "project_id": "booking-padel-44ab1",
+    "storage_bucket": "booking-padel-44ab1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413122938396:android:ae77098dec2581ae2d81d9",
+        "android_client_info": {
+          "package_name": "com.example.booking_padel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBGwwr5Ziyd0SsHmtId_lz7b4mTmxj-Kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
